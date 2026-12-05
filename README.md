@@ -55,3 +55,71 @@ Silahkan membuat akun terlebih dahulu di Github
 - [https://github.com/new](https://github.com/new)
 
 ---
+
+
+# SSH
+## SSH
+- SSH adalah singkatan dari Secure Shell
+- SSH merupakan protokol jaringan untuk komunikasi jaringan yang aman dan terenkripsi
+- Pengguna sistem operasi Linux atau Mac biasanya sudah sangat familiar dengan SSH
+- SSH merupakan aplikasi berbasis terminal
+- Di Linux dan Mac, SSH sudah terinstall secara otomatis, sedangkan di Windows, ketika kita menginstall Git, secara otomatis Git akan menginstall SSH juga
+
+## Git SSH
+- Git sendiri memiliki beberapa mekanisme untuk berkomunikasi dengan Git Server, seperti http dan SSH
+- Pada kelas ini, kita akan menggunakan SSH untuk berkomunikasi dengan Git Server
+- Hal ini karena SSH merupakan protokol yang direkomendasikan ketika berkomunikasi dengan Git Server
+
+
+## SSH Key
+- Hal pertama yang perlu kita lakukan ketika menggunakan SSH adalah, membuat SSH Key
+- SSH Key merupakan kunci yang digunakan untuk autentikasi ke SSH Server
+- Untuk membuat SSH Key, kita bisa gunakan perintah ssh-keygen di terminal
+- Setelah selesai, maka secara otomatis akan terdapat 2 key di local kita, yaitu private key dan public key
+- Kita bisa melihatnya di dalam folder .ssh di Home directory kita
+- File id_rsa adalah private key, dan id_rsa.pub adalah public key
+```
+owi@DESKTOP-T9L9NIF MINGW64 ~
+$ ssh-keygen
+Generating public/private ed25519 key pair.
+Enter file in which to save the key (/c/Users/owi/.ssh/id_ed25519):
+/c/Users/owi/.ssh/id_ed25519 already exists.
+Overwrite (y/n)? y
+Enter passphrase for "/c/Users/owi/.ssh/id_ed25519" (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in /c/Users/owi/.ssh/id_ed25519
+Your public key has been saved in /c/Users/owi/.ssh/id_ed25519.pub
+The key fingerprint is:
+SHA256:CaoT+ruTkxon3f5xdiPJTJdvZSbQPTko6nwHqQRAoJI owi@DESKTOP-T9L9NIF
+The key's randomart image is:
++--[ED25519 256]--+
+|  .oo            |
+| o   .     . o . |
+|E     o   o o =  |
+|.    . o o =   o |
+|  . .   S = . +  |
+| o +   B + o =   |
+|+ =o. . @ + +    |
+| ==o   + + +     |
+|..+=...          |
++----[SHA256]-----+
+
+owi@DESKTOP-T9L9NIF MINGW64 ~
+$ cat .ssh/id_ed25519.pub
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAitPvpEutS/yA/e4cTB4J9sry7Boqy38wtbUdwL/YWs owi@DESKTOP-T9L9NIF
+```
+
+## Menambahkan SSH Public Key ke Github
+- Setelah kita membuat SSH Key, selanjutnya kita perlu meregistrasikan SSH public key ke Github
+- Hal ini dilakukan, agar ketika kita nanti terkoneksi ke Git Server di Github, kita tidak perlu melakukan autentikasi lagi
+- [https://github.com/settings/keys](https://github.com/settings/keys)
+
+
+## Test SSH ke Github
+- Selanjutnya untuk memastikan apakah kita sudah bisa terkoneksi ke Github menggunakan SSH, kita bisa gunakan perintah :
+```
+ssh -T git@github.com
+Hi RIOKOWI! You've successfully authenticated, but GitHub does not provide shell access.
+```
+
+---
