@@ -427,7 +427,10 @@ git submodule update --remote
 git submodule init
 ```
 - Perintah ini akan membaca dari file .gitmodule lalu membuat submodule sesuai dengan file tersebut
-- Selanjutnya untuk download submodule git repository nya, kita bisa gunakan perintah submodule update
+- Selanjutnya untuk download submodule git repository nya, kita bisa gunakan perintah 
+```
+git submodule update --remote
+```
 
 ## Mengubah Branch Submodule
 
