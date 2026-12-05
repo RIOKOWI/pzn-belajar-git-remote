@@ -443,5 +443,7 @@ git submodule set-branch --branch namabranch namafolder
 
 - Untuk menghapus submodule, kita bisa hapus folder submodule nya, lalu ubah file .gitmodules nya
 
-contoh di repo & folder :
+contoh di repo & folder/file :
 - [https://github.com/RIOKOWI/pzn-belajar-git-submodule.git](https://github.com/RIOKOWI/pzn-belajar-git-submodule.git)
+- [scripts](scripts)
+- [.gitmodules](.gitmodules)
