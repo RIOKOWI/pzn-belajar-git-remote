@@ -22,3 +22,36 @@
 ## Diagram Multiple Git Server
 [https://docs.google.com/presentation/d/1-niKm6ktEhS8gQTu4kTUrLJmYlcyBZ8TT1ldmW1XRHo/edit?slide=id.g10e87c17925_0_68#slide=id.g10e87c17925_0_68](https://docs.google.com/presentation/d/1-niKm6ktEhS8gQTu4kTUrLJmYlcyBZ8TT1ldmW1XRHo/edit?slide=id.g10e87c17925_0_68#slide=id.g10e87c17925_0_68)
 
+---
+
+# Git Server
+## Git Server
+- Git Server adalah Server yang bisa digunakan untuk menyimpan repository git yang sudah kita buat di local
+- Ada banyak sekali Git Server yang tersedia, baik itu yang gratis atau pun berbayar
+- Kelebihan ketika kita menggunakan Git Server adalah, data repository aman tersimpan di Server, sehingga jika kita hapus git repository nya di local, repository akan tetap aman di Server
+
+## Contoh Git Server
+- Ada banyak sekali Git Server yang tersedia, kita bisa gunakan salah satunya
+- Github : [https://github.com/](https://github.com/)
+- Gitlab : [https://gitlab.com/](https://gitlab.com/)
+- Bitbucket : [https://bitbucket.org/](https://bitbucket.org/)
+- Dan lain-lain
+
+## Github
+- Pada kelas ini, kita akan menggunakan Git Server yang paling populer dan banyak digunakan, yaitu Github
+- Github memiliki versi gratis dan versi berbayar
+- Banyak sekali project Open Source yang menggunakan Github untuk menyimpan git repository nya
+Silahkan membuat akun terlebih dahulu di Github
+- [https://github.com/](https://github.com/)
+
+---
+
+
+# Git Server Repository
+## Git Server Repository
+- Tiap Git Server biasanya memiliki fitur untuk membuat Git Repository
+- Tidak wajib kita harus membuat Git Repository di local dulu jika ingin membuat Git Repository di Git Server
+- Sekarang silahkan buat Git Repository di Github dengan nama belajar-git-remote
+- [https://github.com/new](https://github.com/new)
+
+---
