@@ -290,6 +290,10 @@ index 0000000..611a3fc
 +</html>
 ```
 
+contoh di file :
+- [index.html](index.html)
+- [au.html](au.html)
+
 ---
 
 # Pull
@@ -311,5 +315,45 @@ git pull namaremote namaremotebranch
 - Lakukan commit dan push di user pertama
 - Lakukan pull di user kedua
 - Bandingkan local branch dan remote branch di user kedua
+
+---
+
+# Tag
+## Tag
+- Saat kita melakukan push data ke remote repository, data Tag tidak akan di push juga ke remote repository
+- Jika kita ingin mengirim data Tag juga, kita perlu melakukan push tag tersebut
+
+
+## Mengirim Tag 
+- Untuk mengirim Tag ke remote repository, kita bisa gunakan perintah 
+```
+git push namaremote namatag
+```
+- Atau jika kita ingin mengirim semua Tag ke remote repository, kita bisa gunakan perintah 
+```
+git push namaremote --tags
+```
+
+
+## Mengambil Tag
+- Untuk mengambil Tag, kita bisa gunakan perintah 
+```
+git fetch namaremote namatag
+```
+- Atau jika kita ingin mengambil semua Tag, kita bisa gunakan perintah 
+```
+git fetch namaremote
+```
+
+## Menghapus Tag
+
+- Saat kita menghapus Tag di local repository, data tag tersebut tetap ada di remote repository
+- Jika kita ingin menghapus Tag di remote repository, kita bisa gunakan perintah :
+```
+git push --delete namaremote namatag
+```
+
+contoh di file :
+- [version.txt](version.txt)
 
 ---
