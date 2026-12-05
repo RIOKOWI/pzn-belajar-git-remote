@@ -365,3 +365,12 @@ contoh di file :
 - Namun, beberapa fitur di remote git repository mendukung fitur yang namanya Pull Request atau Merge Request
 - Fitur ini sangat cocok untuk melakukan review otomatis di remote git repository, tanpa harus manual melakukan review dengan git diff
 
+---
+
+# Merge Conflict
+## Merge Conflict
+- Ketika melakukan Pull Request, kadang sering terjadi Merge Conflict yang menyebabkan tidak bisa lakukan proses merge otomatis
+- Pada kasus seperti itu, kita perlu melakukan merge dari branch asal nya terlebih dahulu, lalu memperbaiki conflict nya
+
+
+
