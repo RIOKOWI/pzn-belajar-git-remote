@@ -243,3 +243,51 @@ git checkout -b localbranch namaremote/remotebranch
 git checkout -b resbob bob
 ```
 
+---
+
+# Fetch
+## Fetch
+- Fetch adalah perintah di Git yang digunakan untuk mendapatkan perubahan terakhir dari remote repository
+- Hal ini berguna ketika misal kita ingin mengetahui perubahan apa aja yang sudah terjadi pada remote repository, mungkin rekan kerja kita sudah menambah perubahan ke remote repository
+- Fetch itu tidak akan mengubah isi local Git Project kita
+
+## Melakukan Fetch
+
+- Untuk melakukan fetch untuk semua branch di remote repository, kita bisa gunakan perintah :
+```
+git fetch namaremote
+```
+- Atau jika kita ingin melakukan fetch untuk branch tertentu saja di remote, kita bisa gunakan :
+```
+git fetch namaremote remotebranch
+```
+
+## Tugas
+
+- Lakukan commit dan push di user pertama
+- Lakukan fetch di user kedua
+- Di user kedua Lakukan git diff dari branch local dan branch remote
+
+
+```
+PS C:\Users\owi\pzn-belajar-git-remote-user2> git diff feature/a..origin/feature/a
+diff --git a/au.html b/au.html
+new file mode 100644
+index 0000000..611a3fc
+--- /dev/null
++++ b/au.html
+@@ -0,0 +1,11 @@
++<!DOCTYPE html>
++<html lang="en">
++<head>
++    <meta charset="UTF-8">
++    <meta name="viewport" content="width=device-width, initial-scale=1.0">
++    <title>Document</title>
++</head>
++<body>
++    <h1>mau uduk gak?</h1>
++</body>
++</html>
+```
+
+---
