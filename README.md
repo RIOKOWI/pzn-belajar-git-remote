@@ -450,3 +450,24 @@ contoh di repo & folder/file :
 - [https://github.com/RIOKOWI/pzn-belajar-git-submodule.git](https://github.com/RIOKOWI/pzn-belajar-git-submodule.git)
 - [scripts](scripts)
 - [.gitmodules](.gitmodules)
+
+---
+
+# Fork
+## Fork
+
+- Salah satu git workflow yang sebelumnya kita jelaskan di kelas Git Branching adalah Forking Workflow
+- Forking Workflow biasanya digunakan ketika kita ingin kontribusi ke project opensource, dimana kita tidak punya akses langsung ke git repository nya, sehingga kita melakukan forking (duplikasi) git repository ke tempat kita
+- Pada kasus menggunakan github, misal kita melakukan forking dari ProgrammerZamanNow ke github profile kita
+
+## Pull Request
+
+- Semua perubahan nanti dilakukan di git repository profile kita
+- Dan setelah selesai, kita bisa melakukan pull request ke repository sumber forking kita
+- Seperti inilah cara kerja ketika kita berkontribusi ke project opensource
+
+contoh di repo :
+- [https://github.com/RIOKOWI/go](https://github.com/RIOKOWI/go)
+- [https://github.com/laravel/go/pull/85](https://github.com/laravel/go/pull/85)
+
+---
