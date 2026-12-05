@@ -218,6 +218,28 @@ git clone urlremoterepository namafolder
 - Simulasikan terdapat dua pengguna
 - Clone project Git di remote di folder yang berbeda
 
+---
 
+# Remote Branch
 
+## Melihat Remote Branch
+
+- Secara default, saat kita melakukan clone, tidak semua remote branch akan di buat di local git project
+- Jika kita ingin melihat semua daftar branch yang ada di remote repository, kita bisa gunakan perintah :
+```
+git branch -r
+```
+- Atau jika kita ingin melihat semua branch di local dan remote, kita bisa gunakan perintah :
+```
+git branch -a
+```
+
+## Membuat Branch dari Remote Branch
+
+- Karena secara default hanya branch utama yang buat di local git project ketika kita clone, kadang kita ingin membuat local branch yang berisikan data dari remote branch
+- Untuk melakukan hal itu, kita bisa gunakan perintah :
+```
+git checkout -b localbranch namaremote/remotebranch
+git checkout -b resbob bob
+```
 
