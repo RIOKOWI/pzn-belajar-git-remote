@@ -162,6 +162,17 @@ git remote rm nama
 - Oleh karena itu, jika kita ingin mengirim perubahan yang terjadi di Git Project di local kita, kita perlu mengirimnya secara manual ke Git Server
 - Untuk mengirim perubahan di local ke git server, kita bisa gunakan perintah yang bernama push
 
+## Push Branch
+- Untuk mengirim perubahan branch ke remote repository dengan nama branch sama:
+```
+git push namaremote localbranch
+```
+- Untuk mengirim perubahan branch ke remote repository dengan nama branch yang berbeda, kita bisa gunakan perintah :
+```
+git push namaremote localbranch:remotebranch
+```
+
+
 ## Push Semua Branch
 - Jika kita ingin mengirim semua perubahan di semua branch ke remote repository, kita bisa gunakan perintah :
 ```
@@ -176,6 +187,36 @@ git push --delete namaremote namabranch
 ```
 - Perlu diingat, menghapus remote branch bukan berarti menghapus branch di local, jadi jika kita ingin hapus di local, kita harus lakukan secara manual
 
+---
+
+# Clone
+## Clone
+- Apa yang harus dilakukan jika misal kita ingin download project Git yang ada di Server ke komputer baru?
+- Hal ini dinamakan perintah clone
+- Dengan perintah clone, kita bisa download project di remote repository ke local dan secara otomatis di download sebagai git project
+
+
+## Melakukan Clone
+
+- Untuk melakukan clone, kita bisa gunakan perintah :
+```
+git clone urlremoterepository
+```
+- Secara default, clone akan membuat project dengan nama folder sama dengan nama project remote repository
+- Jika kita ingin melakukan clone, dengan nama folder yang berbeda dengan nama project remote repository, kita bisa gunakan perintah :
+```
+git clone urlremoterepository namafolder
+```
+
+## Default Hasil Clone
+
+- Default clone akan berisi remote repository origin ke git remote repository yang kita clone
+- Default clone akan berisikan branch utama di remote repository
+
+## Tugas
+
+- Simulasikan terdapat dua pengguna
+- Clone project Git di remote di folder yang berbeda
 
 
 
